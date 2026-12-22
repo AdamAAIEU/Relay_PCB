@@ -1,5 +1,5 @@
 {
-  "name": "SpeedSorter_Relay_PCB",
+  "name": "4NO_Module_Relay",
   "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
   "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
   "created_at": "2026-12-15 09:10:20",
@@ -31,8 +31,8 @@
         "name": "Schematic1",
         "board": "ddfe03a958e614c3",
         "source": "",
-        "version": "1797431427214",
-        "updateTime": 1797431427214
+        "version": "1797873537834",
+        "updateTime": 1797873537834
       }
     },
     "sheets": {
@@ -42,8 +42,8 @@
         "schematic_uuid": "308bab5febfb4a68",
         "zIndex": 1,
         "source": "",
-        "version": "1797431427214",
-        "updateTime": 1797431427214
+        "version": "1797873537834",
+        "updateTime": 1797873537834
       }
     },
     "pcbs": {
@@ -53,8 +53,8 @@
         "board": "ddfe03a958e614c3",
         "parent_uuid": "",
         "source": "",
-        "version": "1797431436691",
-        "updateTime": 1797431436691
+        "version": "1797941607101",
+        "updateTime": 1797941607101
       }
     },
     "panels": {
